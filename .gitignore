@@ -223,12 +223,12 @@ Thumbs.db
 
 ### Docker ###
 # Docker
-Dockerfile
-Dockerfile.prod
-docker-compose.yml
-docker-compose.override.yml
-docker-compose.prod.yml
-.dockerignore
+# Dockerfile
+# Dockerfile.prod
+# docker-compose.yml
+# docker-compose.override.yml
+# docker-compose.prod.yml
+# .dockerignore
 
 # Docker build artifacts
 .docker/
