@@ -245,3 +245,6 @@ network/
 
 # Docker temporary files
 tmp/
+
+!app/scripts/
+!app/scripts/*.py
